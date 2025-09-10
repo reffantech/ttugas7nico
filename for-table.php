@@ -1,0 +1,12 @@
+<table border='1'>
+    <th>No</th>
+    <th>Nama</th>
+<?php
+for ($x = 1; $x <= 15; $x++) {
+  echo "
+    <tr>
+        <th>".$x."</th>
+        <th>Reffan".$x."</th>
+    </tr>
+    ";
+}
